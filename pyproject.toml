@@ -17,5 +17,5 @@ classifiers = [
 ]
 dependencies = []
 
-#[project.urls]
-#Homepage = "https://github.com/mani0109/wordstats-mg"
+[project.urls]
+Homepage = "https://github.com/mani0109/wordstats-mg"
