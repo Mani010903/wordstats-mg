@@ -1,0 +1,21 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "wordstats-mg"
+version = "0.1.0"
+description = "A tiny library for word count, reading time and most common word"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+authors = [{ name = "Mani Gupta", email = "manigupta617291@gmail.com" }]
+keywords = ["text", "words", "statistics"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+dependencies = []
+
+#[project.urls]
+#Homepage = "https://github.com/mani0109/wordstats-mg"

@@ -1,0 +1,1 @@
+from .core import word_count, reading_time, most_common_word
